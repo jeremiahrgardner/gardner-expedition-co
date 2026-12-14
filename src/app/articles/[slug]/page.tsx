@@ -92,7 +92,7 @@ export default async function ArticlePage({ params }: Props) {
               {headings.length > 0 && <details className="reading-mobile-contents"><summary>On this page <span aria-hidden="true">＋</span></summary><nav aria-label="Article sections on mobile"><ol>{contents}</ol></nav></details>}
               <ArticleBody blocks={withMidArticleSignup(article.paragraphs)} />
               {/* Every article ends with a Field Notes signup unless the body already places one inline. */}
-              {!article.paragraphs.some(block => block.startsWith('##SIGNUP##')) && <div className="article-signup"><KitNewsletterForm source="article-end" heading="Get Field Notes in your inbox" subtext="Practical lessons on customer understanding, leadership, and finding the way forward when the map runs out." /></div>}
+              {!article.paragraphs.some(block => block.startsWith('##SIGNUP##')) && <div className="article-signup"><KitNewsletterForm source="article-end" heading="Get Reckonings in your inbox" subtext="Practical lessons on customer understanding, leadership, and finding the way forward when the map runs out." /></div>}
               <ArticleNextStep step={nextStepFor(article)} />
               <footer className="reading-end">
                 <span className="reading-end-mark" aria-hidden="true">◆</span>

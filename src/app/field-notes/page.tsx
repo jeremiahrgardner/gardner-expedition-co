@@ -65,7 +65,7 @@ export default async function FieldNotesPage() {
         </section>
 
         <section className="container" style={{ paddingBlock: 'var(--space-xl, 4rem)' }}>
-          <KitNewsletterForm source="field-notes-index" heading="Get Field Notes in your inbox" subtext="Practical lessons on customer understanding, leadership, and finding the way forward when the map runs out." />
+          <KitNewsletterForm source="field-notes-index" heading="Get Reckonings in your inbox" subtext="Practical lessons on customer understanding, leadership, and finding the way forward when the map runs out." />
         </section>
       </main>
       <SiteFooter />
