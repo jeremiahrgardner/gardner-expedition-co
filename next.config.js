@@ -13,6 +13,8 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      // Free chapter of the current book, hosted on jeremiahgardner.com (see its src/lib/book-offers.ts).
+      { source: '/freechapter', destination: 'https://jeremiahgardner.com/read?utm_source=gardnerexpedition&utm_medium=site&utm_campaign=the-read-ch1', permanent: false },
       { source: '/:path((?!ingest(?:/|$)).+)/', destination: '/:path', permanent: true },
       {
         source: '/frameworks/cave-growth',
