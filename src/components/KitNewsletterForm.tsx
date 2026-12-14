@@ -19,8 +19,8 @@ const FORM_ID = '7437813'
 
 export default function KitNewsletterForm({
   source,
-  label = 'Field Notes',
-  heading = 'Get Field Notes in Your Inbox',
+  label = 'Reckonings',
+  heading = 'Get Reckonings in Your Inbox',
   subtext = 'Raw insights on perception, decision-making, and the patterns that shape how leaders see.',
   className = '',
   formId = FORM_ID,
@@ -151,7 +151,7 @@ export default function KitNewsletterForm({
             disabled={formState === 'loading'}
             className={styles.button}
           >
-            {formState === 'loading' ? 'Subscribing…' : 'Join Field Notes'}
+            {formState === 'loading' ? 'Subscribing…' : 'Join Reckonings'}
           </button>
 
           <p id={`${source}-privacy`} className={styles.finePrint}>No spam. Unsubscribe anytime.</p>
